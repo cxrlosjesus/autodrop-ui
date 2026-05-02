@@ -1,0 +1,21 @@
+# Dependencies
+web/node_modules/
+web/.next/
+web/out/
+
+# Env files — NUNCA subir a Git
+.env
+.env.local
+.env.*.local
+api/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Misc
+.DS_Store
+*.log
